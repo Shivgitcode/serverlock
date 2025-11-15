@@ -1,0 +1,7 @@
+package commands
+
+
+
+func AccessCommands(){
+	
+}
